@@ -194,15 +194,49 @@
             color: var(--accent-color);
         }
 
-        /* Social Icons */
-        .hero-socials { margin-top: 30px; }
-        .hero-socials a {
-            color: var(--text-secondary);
-            font-size: 1.5rem;
-            margin-right: 20px;
-            transition: 0.3s;
+        /* ===== SOCIAL LINKS ===== */
+        .hero-socials {
+            margin-top: 30px;
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 14px;
         }
-        .hero-socials a:hover { color: var(--accent-color); transform: translateY(-3px); display: inline-block; text-shadow: var(--accent-glow); }
+
+        .hero-socials a {
+            width: 46px;
+            height: 46px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-secondary);
+            font-size: 1.35rem;
+            text-decoration: none;
+            background: rgba(255, 255, 255, 0.035);
+            border: 1px solid var(--border-color);
+            border-radius: 14px;
+            transition: transform 0.25s ease, color 0.25s ease,
+                        background 0.25s ease, border-color 0.25s ease,
+                        box-shadow 0.25s ease;
+        }
+
+        .hero-socials a:hover {
+            color: var(--accent-color);
+            background: rgba(208, 0, 255, 0.10);
+            border-color: var(--accent-color);
+            transform: translateY(-4px);
+            box-shadow: var(--accent-glow);
+        }
+
+        /* Font Awesome does not provide a Contra brand icon in every version,
+           so use a neat text-based mark that matches the other social icons. */
+        .contra-mark {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.45rem;
+            line-height: 1;
+            font-weight: 800;
+            letter-spacing: -2px;
+        }
 
         /* Glowing Image Ring */
         .hero-image-box {
@@ -404,11 +438,22 @@
                     I bridge the gap between technical engineering and user-centric design.
                 </p>
                 
-                <div class="hero-socials">
-                    <a href="https://github.com/Purva-Codes" target="_blank"><i class="fa-brands fa-github"></i></a>
-                    <a href="https://www.linkedin.com/in/purva-parab-236965377" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
-                    <a href="https://www.behance.net/purvaparab_29" target="_blank"><i class="fa-brands fa-behance"></i></a>
-                    <a href="mailto:purvaparab225@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+                <div class="hero-socials" aria-label="Social and contact links">
+                    <a href="https://github.com/Purva-Codes" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+                        <i class="fa-brands fa-github" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/purva-parab-236965377" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+                        <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://www.behance.net/purvaparab_29" target="_blank" rel="noopener noreferrer" aria-label="Behance" title="Behance">
+                        <i class="fa-brands fa-behance" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://contra.com/purva_parab_x89o3ygs/work?r=purva_parab_x89o3ygs" target="_blank" rel="noopener noreferrer" aria-label="Contra" title="Contra">
+                        <span class="contra-mark" aria-hidden="true">C</span>
+                    </a>
+                    <a href="mailto:purvaparab225@gmail.com" aria-label="Email" title="Email">
+                        <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                    </a>
                 </div>
             </div>
 
